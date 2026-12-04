@@ -1,0 +1,14 @@
+# Install PyTorch and matching PyG binary extensions first (see README).
+numpy==1.21.0
+scipy==1.8.1
+torch-geometric==2.2.0
+e3nn==0.4.4
+opt-einsum-fx==0.1.4
+sympy==1.10.1
+PyMetis==2023.1.1
+lmdb==1.5.1
+PyYAML==5.4.1
+matplotlib==3.3.4
+rdkit-pypi==2022.9.5
+tqdm==4.58.0
+ocp-models @ git+https://github.com/FAIR-Chem/fairchem.git@d2aaaeb67687785a99f869b4568e59cbbfab7acb
